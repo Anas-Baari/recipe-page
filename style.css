@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(30, 54%, 90%);
+    color: hsl(30, 10%, 34%);
+    font-family: Outfit, sans-serif;
+    line-height: 2rem;
+}
+
+h1, h2 {
+    font-family: 'Young Serif', serif;
+    font-weight: 400;
+}
+
+ h2{
+    font-weight: 600;
+}
+
+p {
+    font-size: 1rem; 
+    font-weight: 400;
+}
+
+/* recipe-card style */
+.recipe-card {
+    background-color: hsl(0, 0%, 100%);
+    max-width: 375px;
+    margin: 0 auto;
+    list-style-position: inside;
+}
+
+/*recipe-content style */
+.recipe-content {
+      padding:20px;
+}
+
+.omelette-img {
+    width: 100%;
+}
+
+/* header style */
+header {
+    margin-block-end: 20px;
+}
+
+.title {
+    color: hsl(24, 5%, 18%);
+}
+
+.intro {
+    line-height: 1.5rem;
+    margin-block-start: 18px;
+}
+
+/* Global section style */
+section {
+    margin-block-end: 24px;
+}
+
+/* hr style */
+hr {
+    margin-block-end: 25px;
+}
+
+/* preparation section style */
+.preparation {
+    background-color: hsl(330, 100%, 98%);
+    padding:16px 20px ;
+    border-radius: 8px;
+}
+
+.heading-preparation {
+    color: hsl(332, 51%, 32%);
+}
+
+.preparation strong {
+    font-weight: 700;
+}
+
+/* ingredients section style */
+.ingredients h2 {
+    color: hsl(14, 45%, 36%);
+    margin-block-end: 8px;
+}
+
+.ingredients ul {
+    list-style-position: outside;
+}
+
+.ingredients ul li {
+    margin-inline-start: 18px;
+    padding-inline-start: 14px;
+}
+
+/* instructions section style */
+.heading-instructions {
+    color: hsl(14, 45%, 36%);
+    margin-block-end: 14px;
+}
+
+.instructions ol li {
+    line-height: 1.5rem;
+    padding-inline-start: 14px;
+    margin-block-end: 12px;
+    list-style-position: outside;
+    margin-inline-start: 25px;
+}
+
+.instructions ol li::marker {
+    color: hsl(14, 45%, 36%);
+    font-weight: 700;
+}
+
+.instructions strong {
+     font-weight: 700;
+}
+
+/* nutrition section style */
+.heading-nutrition {
+   color: hsl(14, 45%, 36%);
+    margin-block-end: 14px;
+}
+
+.nutrition p {
+    line-height: 1.5rem;
+    margin-block-end: 12px;
+}
+
+/* the table inside the nutrition section */
+.nutrition table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.nutrition table td {
+    border-bottom: 1px solid hsl(30, 10%, 34%);
+    padding-block: 8px;
+}
+
+.nutrition table td:first-child {
+    width: 150px;
+    padding-inline-start: 16px; 
+}
+
+.nutrition table td:last-child {
+    color: hsl(14, 45%, 36%);
+    font-weight: 700;
+}
+
+.nutrition table tr:last-child td  {
+    border-bottom: none;
+}
+
+/* footer style */
+.attribution { 
+    font-size: 11px; text-align: center;
+ }
+.attribution a { 
+        color: hsl(228, 45%, 44%);
+}
+
+/* desktop design */
+@media (min-width: 1024px){
+    body {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        margin: 40px 0;
+    }
+    .recipe-card {
+        max-width: 400px; 
+    }
+    .omelette-img {
+        padding: 14px;
+    }
+
+    /* sorry i can't do it any more.... */
+    
+}
+
+
+
+
